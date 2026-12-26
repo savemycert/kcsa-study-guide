@@ -1,8 +1,8 @@
 # KCSA Study Guide: Kubernetes and Cloud Native Security Associate (KCSA)
 
-A free, open study guide for the **Kubernetes and Cloud Native Security Associate (KCSA)** exam. It covers every domain and topic in the official exam guide as a checklist, lists the facts worth memorizing, and links each topic to a full free lesson.
+A free, open study guide for the **Kubernetes and Cloud Native Security Associate (KCSA)** exam. It covers every domain and topic in the official exam guide as a checklist, lists the facts worth memorizing, and links each topic to a full lesson.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -49,11 +49,11 @@ That is 6 domains and 13 topics. Spend your time in proportion to the weights: t
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Overview of Cloud Native Security
 
-**Weight: 14%.** The layered model of cloud-native security, the provider and infrastructure layer, security controls and frameworks, isolation techniques, image and artifact security, and workload and application code security. Official weighting 14%.
+**Weight: 14%.** The layered model of cloud-native security, the provider and infrastructure layer, security controls and frameworks, isolation techniques, image and artifact security, and workload and application code security.
 
 - [ ] **The 4Cs, cloud provider and infrastructure security, and controls and frameworks**
   <br>The 4Cs of Cloud Native Security; Cloud Provider and Infrastructure Security; Controls and Frameworks. Scope: the Cloud, Cluster, Container and Code layers and how each depends on the one beneath it, the shared responsibility model, securing the hosts and cloud accounts a cluster runs on, and preventive, detective and corrective controls.
@@ -68,7 +68,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Kubernetes Cluster Component Security
 
-**Weight: 22%.** Securing each component of a Kubernetes cluster: the API server, controller manager, scheduler and etcd on the control plane; the kubelet, container runtime, kube-proxy and Pods on the nodes; and container networking, client access and storage. Official weighting 22%.
+**Weight: 22%.** Securing each component of a Kubernetes cluster: the API server, controller manager, scheduler and etcd on the control plane; the kubelet, container runtime, kube-proxy and Pods on the nodes; and container networking, client access and storage.
 
 - [ ] **Control plane security: API server, controller manager, scheduler and etcd**
   <br>API Server; Controller Manager; Scheduler; Etcd. Scope: API server authentication, authorization and admission settings, TLS between components, protecting service account signing keys, securing the controller manager and scheduler endpoints, and encrypting, isolating and backing up etcd.
@@ -88,7 +88,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Kubernetes Security Fundamentals
 
-**Weight: 22%.** The built-in Kubernetes security controls: Pod Security Standards and Pod Security Admission, authentication, Secrets, isolation and segmentation, audit logging and network policy. Official weighting 22%.
+**Weight: 22%.** The built-in Kubernetes security controls: Pod Security Standards and Pod Security Admission, authentication, Secrets, isolation and segmentation, audit logging and network policy.
 
 - [ ] **Pod Security Standards and Pod Security Admission**
   <br>Pod Security Standards; Pod Security Admissions. Scope: the Privileged, Baseline and Restricted profiles, the enforce, audit and warn modes, namespace labels and versions, exemptions, and migrating from the removed PodSecurityPolicy.
@@ -108,7 +108,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 4: Kubernetes Threat Model
 
-**Weight: 16%.** How attackers move through a Kubernetes cluster: trust boundaries and data flow, persistence, denial of service, malicious code in containers, network attackers, access to sensitive data and privilege escalation. Official weighting 16%.
+**Weight: 16%.** How attackers move through a Kubernetes cluster: trust boundaries and data flow, persistence, denial of service, malicious code in containers, network attackers, access to sensitive data and privilege escalation.
 
 - [ ] **Trust boundaries, data flow, persistence and denial of service**
   <br>Kubernetes Trust Boundaries and Data Flow; Persistence; Denial of Service. Scope: where trust changes between users, control plane, nodes and workloads, how an attacker keeps a foothold (for example static Pods, DaemonSets, cron jobs or stolen credentials), and resource exhaustion with the limits, quotas and rate limits that counter it.
@@ -123,7 +123,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 5: Platform Security
 
-**Weight: 16%.** Security of the platform around the cluster: the software supply chain, image repositories, observability, service mesh, PKI, connectivity and admission control. Official weighting 16%.
+**Weight: 16%.** Security of the platform around the cluster: the software supply chain, image repositories, observability, service mesh, PKI, connectivity and admission control.
 
 - [ ] **Supply chain security, image repositories and admission control**
   <br>Supply Chain Security; Image Repository; Admission Control. Scope: SBOMs, provenance and image signing, vulnerability scanning, private registries and image pull credentials, and validating and mutating admission webhooks and policy engines that enforce rules at deploy time.
@@ -138,7 +138,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 6: Compliance and Security Frameworks
 
-**Weight: 10%.** Compliance frameworks, threat modeling frameworks, supply chain compliance, and the automation and tooling that checks a cluster against them. Official weighting 10%.
+**Weight: 10%.** Compliance frameworks, threat modeling frameworks, supply chain compliance, and the automation and tooling that checks a cluster against them.
 
 - [ ] **Compliance frameworks, threat modeling, supply chain compliance and tooling**
   <br>Compliance Frameworks; Threat Modeling Frameworks; Supply Chain Compliance; Automation and Tooling. Scope: benchmarks and regulatory frameworks applied to Kubernetes, threat modeling methods, supply-chain frameworks and attestations, and tools that automate configuration and compliance checks.
@@ -148,10 +148,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for KCSA
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [KCSA revision notes](https://www.savemycert.com/revision/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [KCSA revision notes](https://www.savemycert.com/revision/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [KCSA practice questions](https://www.savemycert.com/practice/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [KCSA mock exam](https://www.savemycert.com/mocks/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [KCSA mock exam](https://www.savemycert.com/mocks/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [KCSA cheat sheet](https://www.savemycert.com/cheat-sheet/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -162,9 +162,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [KCSA certification page and curriculum](https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/): the official source (The Linux Foundation)
 - [KCSA certification overview](https://www.savemycert.com/certifications/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide)
-- [KCSA revision notes](https://www.savemycert.com/revision/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide): every lesson, free to read
+- [KCSA revision notes](https://www.savemycert.com/revision/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide): every lesson, free with an account
 - [KCSA practice questions](https://www.savemycert.com/practice/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide): with an explanation on every option
-- [KCSA mock exams](https://www.savemycert.com/mocks/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide): full-length and timed
+- [KCSA mock exams](https://www.savemycert.com/mocks/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [KCSA cheat sheet](https://www.savemycert.com/cheat-sheet/kubernetes-cloud-native-security-associate/?utm_source=github&utm_medium=readme&utm_campaign=kcsa-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
